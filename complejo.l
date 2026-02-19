@@ -14,7 +14,7 @@ WS      [ \t]*
 /* signo */
 SIGN    [+-]
 
-/* real con notación científica */
+/* real con notación científica  */
 DIG     [0-9]
 INT     {DIG}+
 FRAC1   {INT}\.{INT}
