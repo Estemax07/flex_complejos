@@ -33,6 +33,8 @@ No se aceptan números reales puros ni expresiones escritas en lenguaje natural 
 
 ### Compilación
 ```bash
+git clone https://github.com/Estemax07/flex_complejos.git
+cd flex_complejos
 flex complejo.l
-gcc lex.yy.c -o complejo -L$(brew --prefix flex)/lib -lfl
-
+gcc lex.yy.c -o complejo -lfl
+./complejo entrada.txt
